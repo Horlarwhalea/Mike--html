@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+                <title>Michael web page</title>
+                <link href="" rel="icon" />
+        </head>
+        <body>
+            <h1>Michael first web page.</h1>
+            <p>This is a simple web page in html</p>
+            <p>Welcome! This is my very first web page!</p>
+            <a href="https:google.com"> Visit Google.com </a>
+            <h3>unordered lists</h3>
+            <ul>
+                <li>Software Engineering</li>
+                <li>Python</li>
+                <li>Web Development</li>
+            </ul>
+            <h3>Ordered lists</h3>
+            <ol type="a">
+                <li>database</li>
+                <li>Enterprenuership</li>
+                <li>Dart with flutter</li>
+            </ol>
+            <img src="IMG_20250317_084320_694.jpg"
+            width="300" height="200"/>
+        </body>
+</html>
